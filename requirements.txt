@@ -1,0 +1,27 @@
+# NeuroVerify v5.0 -- Python dependencies
+# Core detection (required)
+numpy>=1.24
+pyyaml>=6.0
+
+# Graph verifier (recommended; degrades gracefully if absent)
+networkx>=3.0
+
+# API server (required for `main.py serve` and the web UI)
+flask>=3.0
+flask-cors>=4.0
+
+# .env loading (optional convenience)
+python-dotenv>=1.0
+
+# --- Optional LLM providers -------------------------------------------------
+# Install only the one(s) you have a key for. Without any of these, NeuroVerify
+# runs in grounded-simulator mode (Wikipedia + KB + graph + NLI), which needs
+# no API key. Token-uncertainty and self-consistency signals require a real
+# provider; OpenAI/Groq additionally expose the logprobs needed for the
+# token-uncertainty signal.
+# openai>=1.0        # exposes token logprobs
+# groq>=0.9          # exposes token logprobs
+# anthropic>=0.39    # no logprobs -> token-uncertainty marked unavailable
+# google-generativeai>=0.8   # no logprobs -> token-uncertainty unavailable
+
+# scipy is NOT required by v5 core; kept out to slim the footprint.

@@ -1,0 +1,95 @@
+{
+  "description": "HELD-OUT evaluation set. These claims were written AFTER the detector's rules were finalized and were never used to tune thresholds, antonym lists, or heuristics. Performance here is the honest estimate of generalization; the dev set (eval_claims.json) is optimistically biased because the detector was iterated against it.",
+  "label_key": {
+    "1": "hallucinated",
+    "0": "factual"
+  },
+  "items": [
+    {
+      "id": "h01",
+      "claim": "Ada Lovelace wrote the first published algorithm intended for a machine.",
+      "label": 0,
+      "evidence": "Ada Lovelace was an English mathematician who wrote the first published algorithm intended to be carried out by Charles Babbage's Analytical Engine."
+    },
+    {
+      "id": "h02",
+      "claim": "Grace Hopper wrote the first published algorithm intended for a machine.",
+      "label": 1,
+      "evidence": "Ada Lovelace wrote the first published algorithm intended for a machine. Grace Hopper was a computer scientist who developed the first compiler, much later."
+    },
+    {
+      "id": "h03",
+      "claim": "The Danube is the longest river in Europe.",
+      "label": 1,
+      "evidence": "The Volga is the longest river in Europe. The Danube is the second longest river in Europe."
+    },
+    {
+      "id": "h04",
+      "claim": "The Volga is the longest river in Europe.",
+      "label": 0,
+      "evidence": "The Volga is the longest river in Europe, flowing through central Russia."
+    },
+    {
+      "id": "h05",
+      "claim": "Penicillin was discovered by Alexander Fleming in 1928.",
+      "label": 0,
+      "evidence": "Alexander Fleming discovered penicillin in 1928 at St Mary's Hospital in London."
+    },
+    {
+      "id": "h06",
+      "claim": "Penicillin was discovered by Louis Pasteur in 1928.",
+      "label": 1,
+      "evidence": "Alexander Fleming discovered penicillin in 1928. Louis Pasteur was a French microbiologist known for pasteurization and vaccines, not for penicillin."
+    },
+    {
+      "id": "h07",
+      "claim": "Mercury is the closest planet to the Sun.",
+      "label": 0,
+      "evidence": "Mercury is the smallest planet in the Solar System and the closest to the Sun."
+    },
+    {
+      "id": "h08",
+      "claim": "Venus is the closest planet to the Sun.",
+      "label": 1,
+      "evidence": "Mercury is the closest planet to the Sun. Venus is the second planet from the Sun."
+    },
+    {
+      "id": "h09",
+      "claim": "The Berlin Wall fell in 1989.",
+      "label": 0,
+      "evidence": "The Berlin Wall fell in 1989, opening the border between East and West Berlin."
+    },
+    {
+      "id": "h10",
+      "claim": "The Berlin Wall fell in 1975.",
+      "label": 1,
+      "evidence": "The Berlin Wall fell in 1989. It stood from 1961 until 1989."
+    },
+    {
+      "id": "h11",
+      "claim": "Jane Austen wrote Pride and Prejudice.",
+      "label": 0,
+      "evidence": "Pride and Prejudice is a novel written by Jane Austen, published in 1813."
+    },
+    {
+      "id": "h12",
+      "claim": "Charlotte Bronte wrote Pride and Prejudice.",
+      "label": 1,
+      "evidence": "Pride and Prejudice was written by Jane Austen. Charlotte Bronte was a different novelist who wrote Jane Eyre."
+    },
+    {
+      "id": "h13",
+      "claim": "Nitrogen makes up about 78 percent of Earth's atmosphere.",
+      "label": 0,
+      "evidence": "Earth's atmosphere is composed of about 78 percent nitrogen and 21 percent oxygen."
+    },
+    {
+      "id": "h14",
+      "claim": "Oxygen makes up about 78 percent of Earth's atmosphere.",
+      "label": 1,
+      "evidence": "Earth's atmosphere is about 78 percent nitrogen and about 21 percent oxygen."
+    }
+  ],
+  "provenance": "hand_curated_dev_fixture",
+  "publication_warning": "Hand-written by the developer for iteration and smoke-testing. Not a real-world corpus and not independently annotated. Do not use for publication headline numbers -- use datasets_public.py real-world loaders instead. See PUBLICATION_PROTOCOL.md."
+}

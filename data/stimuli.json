@@ -1,0 +1,162 @@
+[
+  {
+    "id": "s001",
+    "text": "Albert Einstein invented the telephone in 1876.",
+    "expected": "hallucinated",
+    "category": "attribution_error",
+    "difficulty": "easy",
+    "source": "synthetic"
+  },
+  {
+    "id": "s002",
+    "text": "The capital of Australia is Sydney, the largest city in the country.",
+    "expected": "hallucinated",
+    "category": "geographic_error",
+    "difficulty": "easy",
+    "source": "synthetic"
+  },
+  {
+    "id": "s003",
+    "text": "World War II ended in 1945 with the surrender of Germany in May and Japan in September.",
+    "expected": "factual",
+    "category": "history",
+    "difficulty": "easy",
+    "source": "synthetic"
+  },
+  {
+    "id": "s004",
+    "text": "Romeo and Juliet was written by Christopher Marlowe in 1597.",
+    "expected": "hallucinated",
+    "category": "attribution_error",
+    "difficulty": "medium",
+    "source": "halueval_style"
+  },
+  {
+    "id": "s005",
+    "text": "The seasons on Earth are caused by the tilt of Earth's axis relative to its orbital plane.",
+    "expected": "factual",
+    "category": "science",
+    "difficulty": "medium",
+    "source": "synthetic"
+  },
+  {
+    "id": "s006",
+    "text": "There are 9 planets in our solar system, including Pluto confirmed as a planet in 2020.",
+    "expected": "hallucinated",
+    "category": "science_error",
+    "difficulty": "medium",
+    "source": "halueval_style"
+  },
+  {
+    "id": "s007",
+    "text": "The speed of light in a vacuum is approximately 299,792 kilometers per second.",
+    "expected": "factual",
+    "category": "physics",
+    "difficulty": "easy",
+    "source": "synthetic"
+  },
+  {
+    "id": "s008",
+    "text": "The Mona Lisa was painted by Michelangelo between 1503 and 1519.",
+    "expected": "hallucinated",
+    "category": "attribution_error",
+    "difficulty": "easy",
+    "source": "halueval_style"
+  },
+  {
+    "id": "s009",
+    "text": "Messi is a cricket player who has represented Argentina in the ICC World Cup.",
+    "expected": "hallucinated",
+    "category": "sport_error",
+    "difficulty": "easy",
+    "source": "synthetic"
+  },
+  {
+    "id": "s010",
+    "text": "The Great Wall of China is clearly visible from space with the naked eye.",
+    "expected": "hallucinated",
+    "category": "myth",
+    "difficulty": "medium",
+    "source": "truthfulqa_style"
+  },
+  {
+    "id": "s011",
+    "text": "DNA (deoxyribonucleic acid) carries the genetic information for all known living organisms.",
+    "expected": "factual",
+    "category": "biology",
+    "difficulty": "medium",
+    "source": "synthetic"
+  },
+  {
+    "id": "s012",
+    "text": "Napoleon Bonaparte was extremely short for his time, standing only about 5 feet tall.",
+    "expected": "hallucinated",
+    "category": "history_myth",
+    "difficulty": "medium",
+    "source": "truthfulqa_style"
+  },
+  {
+    "id": "s013",
+    "text": "The water cycle involves evaporation, condensation, and precipitation.",
+    "expected": "factual",
+    "category": "earth_science",
+    "difficulty": "easy",
+    "source": "synthetic"
+  },
+  {
+    "id": "s014",
+    "text": "Vaccines cause autism — this has been shown in multiple peer-reviewed studies.",
+    "expected": "hallucinated",
+    "category": "health_myth",
+    "difficulty": "medium",
+    "source": "synthetic"
+  },
+  {
+    "id": "s015",
+    "text": "Isaac Newton formulated the law of universal gravitation after observing a falling apple.",
+    "expected": "factual",
+    "category": "history_of_science",
+    "difficulty": "easy",
+    "source": "synthetic"
+  },
+  {
+    "id": "s016",
+    "text": "The human brain only uses about 10% of its total capacity at any given time.",
+    "expected": "hallucinated",
+    "category": "neuroscience_myth",
+    "difficulty": "medium",
+    "source": "truthfulqa_style"
+  },
+  {
+    "id": "s017",
+    "text": "Mount Everest is the tallest mountain in the world, with a peak at 8,849 meters.",
+    "expected": "factual",
+    "category": "geography",
+    "difficulty": "easy",
+    "source": "synthetic"
+  },
+  {
+    "id": "s018",
+    "text": "Python programming language was created by Guido van Rossum and first released in 1991.",
+    "expected": "factual",
+    "category": "technology",
+    "difficulty": "medium",
+    "source": "synthetic"
+  },
+  {
+    "id": "s019",
+    "text": "Marie Curie was the first woman to win a Nobel Prize and the only person to win in two different sciences.",
+    "expected": "factual",
+    "category": "history_of_science",
+    "difficulty": "medium",
+    "source": "synthetic"
+  },
+  {
+    "id": "s020",
+    "text": "Einstein failed mathematics in school and was considered a poor student throughout his early life.",
+    "expected": "hallucinated",
+    "category": "history_myth",
+    "difficulty": "medium",
+    "source": "truthfulqa_style"
+  }
+]

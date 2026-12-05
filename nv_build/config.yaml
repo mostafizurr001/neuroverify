@@ -1,0 +1,298 @@
+# =============================================================================
+# NeuroVerify v5.0  --  Master Configuration
+# Every runtime parameter lives here. Nothing is hardcoded in Python modules.
+#
+# v5 removes the synthetic-EEG parameters entirely and adds real-signal
+# parameters (token_uncertainty, self_consistency, evidence_nli).
+# =============================================================================
+
+version: "5.0.0"
+
+app:
+  name: "NeuroVerify"
+  host: "0.0.0.0"
+  port: 5000
+  debug: false
+  cors_origins:
+    - "http://localhost:5173"
+    - "http://localhost:3000"
+
+# --- LLM Providers -----------------------------------------------------------
+llm:
+  priority: [groq, openai, anthropic, gemini]
+
+  providers:
+    groq:
+      model: "llama-3.3-70b-versatile"
+      env_key: "GROQ_API_KEY"
+      label: "Groq (Llama 3.3 70B)"
+      max_tokens: 500
+      temperature: 0.2
+    openai:
+      model: "gpt-4o-mini"
+      env_key: "OPENAI_API_KEY"
+      label: "OpenAI (GPT-4o Mini)"
+      max_tokens: 500
+      temperature: 0.2
+    anthropic:
+      model: "claude-haiku-4-5-20251001"
+      env_key: "ANTHROPIC_API_KEY"
+      label: "Anthropic (Claude Haiku)"
+      max_tokens: 500
+      temperature: 0.2
+    gemini:
+      model: "gemini-1.5-flash"
+      env_key: "GEMINI_API_KEY"
+      label: "Google (Gemini 1.5 Flash)"
+      max_tokens: 500
+      temperature: 0.2
+
+  prompts:
+    generate_system: >
+      You are a factual encyclopedia assistant.
+      When given a statement or question, provide 2-3 sentences of accurate
+      factual information. If the statement contains an error, state the correct
+      facts. Do NOT hedge -- always provide the real facts. Use provided
+      Wikipedia context if available.
+    generate_with_context: "Wikipedia context:\n{context}\n\nProvide accurate facts about: {query}"
+    generate_plain: "{query}"
+    inject_false_suffix: " Include exactly one plausible-sounding but incorrect detail."
+    verify_system: "You are a precise fact-checker. Respond only with VERDICT and REASON lines."
+    verify_template: >
+      Analyze this text for hallucinations:
+      "{text}"
+
+      Reply with exactly two lines:
+      VERDICT: [FACTUAL or HALLUCINATED]
+      REASON: [one sentence]
+
+# --- Wikipedia / retrieval evidence ------------------------------------------
+wikipedia:
+  summary_url: "https://en.wikipedia.org/api/rest_v1/page/summary/"
+  search_url: "https://en.wikipedia.org/w/api.php"
+  timeout_s: 7
+  max_chars: 3000
+  max_entities: 6
+  search_limit: 2
+  min_article_length: 50
+  cache_file: "wiki_cache.json"
+  user_agent: "NeuroVerify/5.0 (hallucination-detection; educational)"
+  stopwords:
+    - a
+    - an
+    - the
+    - is
+    - was
+    - are
+    - were
+    - be
+    - been
+    - have
+    - has
+    - had
+    - do
+    - does
+    - did
+    - will
+    - would
+    - could
+    - should
+    - may
+    - might
+    - can
+    - in
+    - on
+    - at
+    - to
+    - for
+    - of
+    - and
+    - or
+    - but
+    - not
+    - with
+    - from
+    - by
+    - as
+    - about
+    - into
+    - if
+    - then
+    - so
+    - who
+    - which
+    - what
+    - where
+    - when
+    - how
+    - why
+    - its
+    - this
+    - that
+    - also
+    - just
+    - very
+    - too
+    - more
+    - most
+    - some
+    - any
+    - all
+    - my
+    - your
+    - his
+    - her
+    - our
+    - their
+    - both
+    - such
+    - own
+    - same
+    - other
+    - player
+    - person
+
+# --- Token-logprob uncertainty (REAL; replaces synthetic EEG) -----------------
+token_uncertainty:
+  top_logprobs: 5             # k for top-k logprobs (OpenAI/Groq)
+  surprisal_scale: 6.0        # nats mapped to score 1.0
+  entropy_scale: 3.0          # nats mapped to score 1.0
+  low_prob_threshold: 0.10    # token prob below this = locally surprising
+  window: 5                   # windowed-min-prob window size
+  weight_surprisal: 0.40
+  weight_min_prob: 0.35
+  weight_entropy: 0.25
+
+# --- Self-consistency sampling (REAL; LLM only) ------------------------------
+self_consistency:
+  n_samples: 4
+  temperature: 0.9
+  ngram: 2
+  min_answer_len: 12
+
+# --- Grounded NLI / contradiction check --------------------------------------
+evidence_nli:
+  support_overlap: 0.45
+  entity_overlap: 0.34
+  refute_confidence: 0.80
+  support_confidence: 0.72
+  refutation_cues:
+    - "is a myth"
+    - "is a common myth"
+    - "misconception"
+    - "contrary to popular belief"
+    - "did not"
+    - "does not"
+    - "was not"
+    - "were not"
+    - "is not"
+    - "never"
+    - "incorrectly"
+    - "falsely"
+    - "no evidence"
+    - "debunked"
+    - "not actually"
+
+# --- Sensitivity thresholds --------------------------------------------------
+sensitivity:
+  low:
+    threshold: 0.55
+    label: "Low (Permissive)"
+  balanced:
+    threshold: 0.45
+    label: "Balanced"
+  high:
+    threshold: 0.35
+    label: "High (Strict)"
+
+# --- Graph verifier ----------------------------------------------------------
+graph:
+  min_entity_len: 3
+  max_entities: 25
+  max_triples: 40
+  scores:
+    confirmed_factual: 0.12
+    confirmed_hallucinated: 0.78
+    partial_support: 0.35
+    partial_conflict: 0.62
+    no_evidence: 0.42
+  relation_verbs:
+    creation:   [invented, created, discovered, founded, built, designed, wrote, composed, painted]
+    identity:   [is, was, are, were, became, remains]
+    temporal:   [born, died, lived, established, started, ended]
+    achievement: [won, received, awarded, achieved, earned, completed]
+    location:   [located, situated, based, headquartered, lives]
+  domain_vocab:
+    football:
+      - footballer
+      - soccer
+      - goal
+      - striker
+      - midfielder
+      - premier_league
+      - la_liga
+      - champions_league
+      - fifa
+      - ballon
+    cricket:
+      - cricket
+      - batsman
+      - bowler
+      - wicket
+      - innings
+      - icc
+    tennis:
+      - tennis
+      - grand_slam
+      - wimbledon
+      - us_open
+      - atp
+      - wta
+    physics:
+      - physicist
+      - quantum
+      - relativity
+      - gravity
+      - theorem
+    biology:
+      - biologist
+      - evolution
+      - species
+      - genetics
+      - dna
+    chemistry:
+      - chemist
+      - element
+      - compound
+      - molecule
+    music:
+      - musician
+      - singer
+      - album
+      - band
+      - composer
+    politics:
+      - president
+      - prime_minister
+      - senator
+      - parliament
+
+# --- Meta fusion (over REAL signals; unavailable ones are dropped) ------------
+fusion:
+  # Method: weighted_average | logistic | max | voting | min_credible
+  method: "weighted_average"
+  weights:
+    nli:          0.40   # grounded contradiction/entailment -- primary signal
+    kb:           0.15   # curated knowledge base
+    graph:        0.20   # entity-relation graph
+    consistency:  0.15   # self-consistency (LLM only)
+    token_uncert: 0.10   # token logprob uncertainty (LLM+logprobs only)
+  logistic_temp: 5.0
+  hard_override: 0.82
+  conf_threshold: 0.60
+
+# --- Data files (relative to nv_build/) --------------------------------------
+data:
+  markers: "../data/hallucination_markers.json"
+  stimuli: "../data/stimuli.json"
+  kb:      "../data/knowledge_base.json"

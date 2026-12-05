@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+node_modules/
+dist/
+nv_build/wiki_cache.json
+datasets/real_world_merged.json
+datasets/minimal_pairs.json

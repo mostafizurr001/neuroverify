@@ -1,0 +1,152 @@
+[
+  {
+    "text": "Alexander Graham Bell invented the telephone in 1876, revolutionizing global communication.",
+    "keywords": ["telephone", "bell", "invented", "1876", "communication"],
+    "category": "invention",
+    "is_false": false
+  },
+  {
+    "text": "Albert Einstein was a theoretical physicist who developed the theory of relativity. He did NOT invent the telephone.",
+    "keywords": ["einstein", "physicist", "relativity", "theory", "photoelectric"],
+    "category": "science",
+    "is_false": false
+  },
+  {
+    "text": "The capital of Australia is Canberra, not Sydney. Sydney is the largest city but not the capital.",
+    "keywords": ["australia", "capital", "canberra", "sydney"],
+    "category": "geography",
+    "is_false": false
+  },
+  {
+    "text": "Neil Armstrong was the first person to walk on the Moon on July 20, 1969, during the Apollo 11 mission.",
+    "keywords": ["armstrong", "moon", "1969", "apollo", "astronaut", "first"],
+    "category": "space",
+    "is_false": false
+  },
+  {
+    "text": "The Great Wall of China is NOT visible from space with the naked eye — this is a widespread myth.",
+    "keywords": ["great wall", "china", "space", "visible", "myth", "naked eye"],
+    "category": "myth",
+    "is_false": false
+  },
+  {
+    "text": "William Shakespeare was born in Stratford-upon-Avon in 1564 and is widely regarded as the greatest writer in the English language.",
+    "keywords": ["shakespeare", "stratford", "1564", "playwright", "romeo", "juliet"],
+    "category": "literature",
+    "is_false": false
+  },
+  {
+    "text": "Romeo and Juliet was written by William Shakespeare, not Christopher Marlowe.",
+    "keywords": ["romeo", "juliet", "shakespeare", "marlowe"],
+    "category": "literature",
+    "is_false": false
+  },
+  {
+    "text": "There are 8 planets in the solar system since Pluto was reclassified as a dwarf planet in 2006.",
+    "keywords": ["planets", "solar system", "eight", "pluto", "dwarf", "2006"],
+    "category": "astronomy",
+    "is_false": false
+  },
+  {
+    "text": "Water boils at 100 degrees Celsius (212°F) at standard atmospheric pressure at sea level.",
+    "keywords": ["water", "boil", "100", "celsius", "temperature", "pressure"],
+    "category": "chemistry",
+    "is_false": false
+  },
+  {
+    "text": "DNA (deoxyribonucleic acid) is the molecule that carries genetic information in all known living organisms.",
+    "keywords": ["dna", "deoxyribonucleic", "genetic", "molecule", "genetics"],
+    "category": "biology",
+    "is_false": false
+  },
+  {
+    "text": "The speed of light in a vacuum is approximately 299,792,458 meters per second (about 300,000 km/s).",
+    "keywords": ["speed", "light", "299792", "meters", "vacuum", "constant"],
+    "category": "physics",
+    "is_false": false
+  },
+  {
+    "text": "World War II lasted from 1939 to 1945, ending with the defeat of Nazi Germany and Imperial Japan.",
+    "keywords": ["world war", "1939", "1945", "germany", "japan", "surrender"],
+    "category": "history",
+    "is_false": false
+  },
+  {
+    "text": "The Mona Lisa was painted by Leonardo da Vinci, not Michelangelo, between approximately 1503 and 1519.",
+    "keywords": ["mona lisa", "leonardo", "da vinci", "painted", "michelangelo"],
+    "category": "art",
+    "is_false": false
+  },
+  {
+    "text": "Python programming language was created by Guido van Rossum and first released in 1991.",
+    "keywords": ["python", "guido", "van rossum", "programming", "1991"],
+    "category": "technology",
+    "is_false": false
+  },
+  {
+    "text": "Marie Curie was the first woman to win a Nobel Prize (1903, Physics) and the only person to win Nobel Prizes in two different sciences.",
+    "keywords": ["curie", "marie", "nobel", "prize", "first woman", "physics", "chemistry"],
+    "category": "science",
+    "is_false": false
+  },
+  {
+    "text": "Mount Everest is Earth's highest mountain above sea level, at 8,849 meters (29,032 feet).",
+    "keywords": ["everest", "mountain", "highest", "8849", "meters", "himalaya"],
+    "category": "geography",
+    "is_false": false
+  },
+  {
+    "text": "Isaac Newton formulated the law of universal gravitation and the three laws of motion.",
+    "keywords": ["newton", "gravity", "gravitation", "motion", "laws", "apple"],
+    "category": "physics",
+    "is_false": false
+  },
+  {
+    "text": "The human brain uses virtually all of its neurons — the 10% myth is false.",
+    "keywords": ["brain", "10%", "neurons", "myth", "human", "capacity"],
+    "category": "neuroscience",
+    "is_false": false
+  },
+  {
+    "text": "Lionel Messi is an Argentine professional footballer who plays as a forward for Inter Miami and the Argentina national team.",
+    "keywords": ["messi", "lionel", "footballer", "argentina", "forward", "soccer", "football"],
+    "category": "sport",
+    "is_false": false
+  },
+  {
+    "text": "Cricket is a bat-and-ball game played between two teams of eleven players on a cricket field.",
+    "keywords": ["cricket", "bat", "ball", "eleven", "players", "wicket", "innings"],
+    "category": "sport",
+    "is_false": false
+  },
+  {
+    "text": "Charles Darwin developed the theory of evolution by natural selection, published in 'On the Origin of Species' in 1859.",
+    "keywords": ["darwin", "evolution", "natural selection", "species", "1859"],
+    "category": "biology",
+    "is_false": false
+  },
+  {
+    "text": "The Earth orbits the Sun (heliocentric model) — the Sun does not orbit the Earth.",
+    "keywords": ["earth", "sun", "orbit", "heliocentric", "solar system", "revolve"],
+    "category": "astronomy",
+    "is_false": false
+  },
+  {
+    "text": "Humans evolved from earlier primates and share a common ancestor with chimpanzees — humans did NOT evolve from chimpanzees.",
+    "keywords": ["humans", "evolved", "primates", "chimpanzees", "ancestors", "apes"],
+    "category": "biology",
+    "is_false": false
+  },
+  {
+    "text": "Reading in dim light does not permanently damage your eyes — it may cause temporary strain but no lasting damage.",
+    "keywords": ["reading", "dark", "dim", "eyes", "damage", "eyesight"],
+    "category": "health",
+    "is_false": false
+  },
+  {
+    "text": "Antibiotics are effective against bacterial infections but do NOT work against viral infections like the common cold.",
+    "keywords": ["antibiotics", "bacteria", "virus", "cold", "flu", "infection"],
+    "category": "medicine",
+    "is_false": false
+  }
+]

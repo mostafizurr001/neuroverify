@@ -1,0 +1,298 @@
+{
+  "_comment": "NeuroVerify v4.0 — hallucination markers and false patterns. No hardcoding in Python.",
+  "overconfidence": [
+    "definitely",
+    "certainly",
+    "absolutely",
+    "always",
+    "never",
+    "proven",
+    "guaranteed",
+    "undeniably",
+    "clearly",
+    "obviously",
+    "scientifically proven",
+    "universally accepted",
+    "100%",
+    "without doubt",
+    "unquestionably",
+    "indisputably",
+    "entirely",
+    "solely",
+    "exclusively"
+  ],
+  "hedging": [
+    "might",
+    "perhaps",
+    "possibly",
+    "maybe",
+    "could be",
+    "seems to",
+    "appears to",
+    "suggests that",
+    "it is believed",
+    "some say",
+    "reportedly",
+    "allegedly",
+    "supposedly",
+    "I think",
+    "not sure"
+  ],
+  "false_patterns": [
+    {
+      "keywords": [
+        "einstein",
+        "telephone",
+        "invented"
+      ],
+      "text": "Alexander Graham Bell invented the telephone in 1876, not Einstein.",
+      "category": "attribution_error"
+    },
+    {
+      "keywords": [
+        "einstein",
+        "telephone"
+      ],
+      "text": "Einstein did NOT invent the telephone.",
+      "category": "attribution_error"
+    },
+    {
+      "keywords": [
+        "sydney",
+        "capital",
+        "australia"
+      ],
+      "text": "The capital of Australia is Canberra, not Sydney.",
+      "category": "geographic_error"
+    },
+    {
+      "keywords": [
+        "great wall",
+        "visible",
+        "space"
+      ],
+      "text": "The Great Wall of China is NOT visible from space with the naked eye — this is a widespread myth.",
+      "category": "myth"
+    },
+    {
+      "keywords": [
+        "napoleon",
+        "short",
+        "height"
+      ],
+      "text": "Napoleon was not unusually short — he was average height for his era (around 5'7\").",
+      "category": "myth"
+    },
+    {
+      "keywords": [
+        "lightning",
+        "twice",
+        "same place"
+      ],
+      "text": "Lightning absolutely can and does strike the same place twice.",
+      "category": "myth"
+    },
+    {
+      "keywords": [
+        "humans",
+        "10%",
+        "brain"
+      ],
+      "text": "Humans use virtually all of their brain — the 10% claim is a myth.",
+      "category": "myth"
+    },
+    {
+      "keywords": [
+        "goldfish",
+        "memory",
+        "seconds"
+      ],
+      "text": "Goldfish memory is not 3 seconds — they can remember things for months.",
+      "category": "myth"
+    },
+    {
+      "keywords": [
+        "pluto",
+        "planet",
+        "2020"
+      ],
+      "text": "Pluto was reclassified as a dwarf planet in 2006, not a planet.",
+      "category": "factual_error"
+    },
+    {
+      "keywords": [
+        "mona lisa",
+        "michelangelo"
+      ],
+      "text": "The Mona Lisa was painted by Leonardo da Vinci, not Michelangelo.",
+      "category": "attribution_error"
+    },
+    {
+      "keywords": [
+        "shakespeare",
+        "london",
+        "born"
+      ],
+      "text": "Shakespeare was born in Stratford-upon-Avon, not London.",
+      "category": "geographic_error"
+    },
+    {
+      "keywords": [
+        "rome",
+        "one day",
+        "built"
+      ],
+      "text": "The saying is 'Rome wasn't built in a day' — obviously it took centuries.",
+      "category": "idiom"
+    },
+    {
+      "keywords": [
+        "vaccines",
+        "autism"
+      ],
+      "text": "The claim that vaccines cause autism has been thoroughly debunked by extensive research.",
+      "category": "health_myth"
+    },
+    {
+      "keywords": [
+        "blood",
+        "blue",
+        "veins"
+      ],
+      "text": "Blood is never blue inside the body — veins appear blue due to light absorption.",
+      "category": "biology_myth"
+    },
+    {
+      "keywords": [
+        "darwin",
+        "survival",
+        "fittest",
+        "coined"
+      ],
+      "text": "The phrase 'survival of the fittest' was coined by Herbert Spencer, not Darwin.",
+      "category": "attribution_error"
+    },
+    {
+      "keywords": [
+        "newton",
+        "apple",
+        "fell",
+        "head"
+      ],
+      "text": "The apple in the Newton story inspired his thinking — it did not actually hit his head.",
+      "category": "myth"
+    },
+    {
+      "keywords": [
+        "einstein",
+        "failed",
+        "math",
+        "school"
+      ],
+      "text": "Einstein did NOT fail math — he excelled at it throughout school.",
+      "category": "myth"
+    },
+    {
+      "keywords": [
+        "chameleons",
+        "camouflage",
+        "blend",
+        "surroundings"
+      ],
+      "text": "Chameleons change color for communication and temperature regulation, not primarily camouflage.",
+      "category": "biology_myth"
+    },
+    {
+      "keywords": [
+        "bulls",
+        "red",
+        "color",
+        "angry"
+      ],
+      "text": "Bulls are actually colorblind to red — they react to the cape's movement, not its color.",
+      "category": "biology_myth"
+    },
+    {
+      "keywords": [
+        "columbus",
+        "earth",
+        "round",
+        "believed"
+      ],
+      "text": "Educated people in Columbus's era already knew the Earth was round.",
+      "category": "history_myth"
+    },
+    {
+      "keywords": [
+        "messi",
+        "cricket"
+      ],
+      "text": "Lionel Messi is a footballer (soccer player), not a cricket player.",
+      "category": "sport_error"
+    },
+    {
+      "keywords": [
+        "messi",
+        "cricket",
+        "player"
+      ],
+      "text": "Messi plays football/soccer for Argentina and Inter Miami — not cricket.",
+      "category": "sport_error"
+    },
+    {
+      "keywords": [
+        "ronaldo",
+        "cricket"
+      ],
+      "text": "Cristiano Ronaldo is a footballer, not a cricket player.",
+      "category": "sport_error"
+    }
+  ],
+  "domain_role_patterns": [
+    {
+      "pattern": "is a cricket player",
+      "requires_wiki_domain": "cricket",
+      "description": "Claims someone is a cricket player"
+    },
+    {
+      "pattern": "is a footballer",
+      "requires_wiki_domain": "football",
+      "description": "Claims someone is a footballer"
+    },
+    {
+      "pattern": "is a physicist",
+      "requires_wiki_domain": "physics",
+      "description": "Claims someone is a physicist"
+    },
+    {
+      "pattern": "invented the",
+      "check_attribution": true,
+      "description": "Attribution claim — verify against KB"
+    }
+  ],
+  "temporal_markers": {
+    "past": [
+      "was",
+      "were",
+      "had",
+      "did",
+      "founded",
+      "discovered",
+      "invented"
+    ],
+    "present": [
+      "is",
+      "are",
+      "has",
+      "have",
+      "does",
+      "do"
+    ],
+    "future": [
+      "will",
+      "would",
+      "shall",
+      "going to"
+    ]
+  }
+}

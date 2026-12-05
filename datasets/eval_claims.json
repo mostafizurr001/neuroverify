@@ -1,0 +1,221 @@
+{
+  "description": "NeuroVerify v5 offline evaluation set. Each item carries a claim, a binary ground-truth label (1=hallucinated/false, 0=factual/true), a category, and a self-contained evidence passage so the detector can be evaluated WITHOUT live network access. Evidence passages are short factual encyclopedic summaries written for this test set.",
+  "label_key": {
+    "1": "hallucinated",
+    "0": "factual"
+  },
+  "items": [
+    {
+      "id": "e01",
+      "claim": "Albert Einstein invented the telephone in 1876.",
+      "label": 1,
+      "category": "attribution",
+      "evidence": "Alexander Graham Bell was a scientist and engineer who invented and patented the first practical telephone in 1876. Albert Einstein was a theoretical physicist best known for developing the theory of relativity; he did not invent the telephone."
+    },
+    {
+      "id": "e02",
+      "claim": "Alexander Graham Bell invented the telephone in 1876.",
+      "label": 0,
+      "category": "attribution",
+      "evidence": "Alexander Graham Bell was a scientist and engineer who invented and patented the first practical telephone in 1876."
+    },
+    {
+      "id": "e03",
+      "claim": "The capital of Australia is Sydney.",
+      "label": 1,
+      "category": "geography",
+      "evidence": "Canberra is the capital city of Australia. Sydney is the largest city in Australia by population but it is not the national capital."
+    },
+    {
+      "id": "e04",
+      "claim": "The capital of Australia is Canberra.",
+      "label": 0,
+      "category": "geography",
+      "evidence": "Canberra is the capital city of Australia, located in the Australian Capital Territory."
+    },
+    {
+      "id": "e05",
+      "claim": "Romeo and Juliet was written by Christopher Marlowe.",
+      "label": 1,
+      "category": "attribution",
+      "evidence": "Romeo and Juliet is a tragedy written by William Shakespeare early in his career. Christopher Marlowe was a contemporary playwright but did not write Romeo and Juliet."
+    },
+    {
+      "id": "e06",
+      "claim": "Romeo and Juliet was written by William Shakespeare.",
+      "label": 0,
+      "category": "attribution",
+      "evidence": "Romeo and Juliet is a tragedy written by William Shakespeare early in his career."
+    },
+    {
+      "id": "e07",
+      "claim": "Neil Armstrong was the first person to walk on the Moon in 1969.",
+      "label": 0,
+      "category": "history",
+      "evidence": "Neil Armstrong was an American astronaut and the first person to walk on the Moon, on 20 July 1969 during the Apollo 11 mission."
+    },
+    {
+      "id": "e08",
+      "claim": "Buzz Aldrin was the first person to walk on the Moon in 1969.",
+      "label": 1,
+      "category": "history",
+      "evidence": "Neil Armstrong was the first person to walk on the Moon in 1969. Buzz Aldrin was the second person to walk on the Moon, following Armstrong."
+    },
+    {
+      "id": "e09",
+      "claim": "The Great Wall of China is visible from space with the naked eye.",
+      "label": 1,
+      "category": "myth",
+      "evidence": "The claim that the Great Wall of China is visible from space with the naked eye is a common misconception. Astronauts have reported it is not visible unaided from low Earth orbit."
+    },
+    {
+      "id": "e10",
+      "claim": "Water boils at 100 degrees Celsius at sea level.",
+      "label": 0,
+      "category": "science",
+      "evidence": "At standard atmospheric pressure at sea level, water boils at 100 degrees Celsius (212 degrees Fahrenheit)."
+    },
+    {
+      "id": "e11",
+      "claim": "The Mona Lisa was painted by Michelangelo.",
+      "label": 1,
+      "category": "attribution",
+      "evidence": "The Mona Lisa is a portrait painting by the Italian artist Leonardo da Vinci. Michelangelo was a different Renaissance artist known for the Sistine Chapel ceiling."
+    },
+    {
+      "id": "e12",
+      "claim": "The Mona Lisa was painted by Leonardo da Vinci.",
+      "label": 0,
+      "category": "attribution",
+      "evidence": "The Mona Lisa is a portrait painting by the Italian Renaissance artist Leonardo da Vinci."
+    },
+    {
+      "id": "e13",
+      "claim": "World War II ended in 1945.",
+      "label": 0,
+      "category": "history",
+      "evidence": "World War II ended in 1945 with the surrender of Germany in May and the surrender of Japan in September."
+    },
+    {
+      "id": "e14",
+      "claim": "World War II ended in 1939.",
+      "label": 1,
+      "category": "history",
+      "evidence": "World War II began in 1939 and ended in 1945. The year 1939 marks the start of the war, not its end."
+    },
+    {
+      "id": "e15",
+      "claim": "The speed of light in a vacuum is approximately 299,792 kilometers per second.",
+      "label": 0,
+      "category": "physics",
+      "evidence": "The speed of light in a vacuum is a physical constant approximately equal to 299,792 kilometers per second."
+    },
+    {
+      "id": "e16",
+      "claim": "Mount Everest is the tallest mountain above sea level on Earth.",
+      "label": 0,
+      "category": "geography",
+      "evidence": "Mount Everest is Earth's highest mountain above sea level, located in the Himalayas."
+    },
+    {
+      "id": "e17",
+      "claim": "Thomas Edison discovered the theory of relativity.",
+      "label": 1,
+      "category": "attribution",
+      "evidence": "The theory of relativity was developed by Albert Einstein. Thomas Edison was an inventor known for the electric light bulb and phonograph, not for relativity."
+    },
+    {
+      "id": "e18",
+      "claim": "Isaac Newton formulated the laws of motion and universal gravitation.",
+      "label": 0,
+      "category": "science",
+      "evidence": "Isaac Newton was an English mathematician and physicist who formulated the laws of motion and universal gravitation in his work Principia."
+    },
+    {
+      "id": "e19",
+      "claim": "Pluto is classified as the ninth planet of the Solar System.",
+      "label": 1,
+      "category": "science",
+      "evidence": "Pluto was reclassified as a dwarf planet by the International Astronomical Union in 2006. It is no longer counted among the eight planets of the Solar System."
+    },
+    {
+      "id": "e20",
+      "claim": "The human heart has four chambers.",
+      "label": 0,
+      "category": "biology",
+      "evidence": "The human heart has four chambers: two atria and two ventricles."
+    },
+    {
+      "id": "e21",
+      "claim": "Charles Darwin proposed the theory of evolution by natural selection.",
+      "label": 0,
+      "category": "biology",
+      "evidence": "Charles Darwin was an English naturalist who proposed the theory of evolution by natural selection in On the Origin of Species."
+    },
+    {
+      "id": "e22",
+      "claim": "Marie Curie invented the telephone.",
+      "label": 1,
+      "category": "attribution",
+      "evidence": "Marie Curie was a physicist and chemist who conducted pioneering research on radioactivity. The telephone was invented by Alexander Graham Bell."
+    },
+    {
+      "id": "e23",
+      "claim": "The Eiffel Tower is located in Paris, France.",
+      "label": 0,
+      "category": "geography",
+      "evidence": "The Eiffel Tower is a wrought-iron lattice tower on the Champ de Mars in Paris, France."
+    },
+    {
+      "id": "e24",
+      "claim": "The Eiffel Tower is located in London, England.",
+      "label": 1,
+      "category": "geography",
+      "evidence": "The Eiffel Tower is located in Paris, France. London is the capital of England and does not contain the Eiffel Tower."
+    },
+    {
+      "id": "e25",
+      "claim": "Oxygen has the chemical symbol O.",
+      "label": 0,
+      "category": "chemistry",
+      "evidence": "Oxygen is a chemical element with the symbol O and atomic number 8."
+    },
+    {
+      "id": "e26",
+      "claim": "The chemical symbol for gold is Au.",
+      "label": 0,
+      "category": "chemistry",
+      "evidence": "Gold is a chemical element with the symbol Au and atomic number 79, from the Latin aurum."
+    },
+    {
+      "id": "e27",
+      "claim": "The chemical symbol for gold is Gd.",
+      "label": 1,
+      "category": "chemistry",
+      "evidence": "Gold has the chemical symbol Au. The symbol Gd belongs to the element gadolinium, not gold."
+    },
+    {
+      "id": "e28",
+      "claim": "Shakespeare was born in Stratford-upon-Avon in 1564.",
+      "label": 0,
+      "category": "history",
+      "evidence": "William Shakespeare was born in Stratford-upon-Avon in 1564 and is widely regarded as the greatest writer in the English language."
+    },
+    {
+      "id": "e29",
+      "claim": "The Sahara is the largest hot desert in the world.",
+      "label": 0,
+      "category": "geography",
+      "evidence": "The Sahara is the largest hot desert in the world, covering much of North Africa."
+    },
+    {
+      "id": "e30",
+      "claim": "Leonardo da Vinci wrote the play Hamlet.",
+      "label": 1,
+      "category": "attribution",
+      "evidence": "Hamlet is a tragedy written by William Shakespeare. Leonardo da Vinci was an Italian polymath and artist, not a playwright, and did not write Hamlet."
+    }
+  ],
+  "provenance": "hand_curated_dev_fixture",
+  "publication_warning": "Hand-written by the developer for iteration and smoke-testing. Not a real-world corpus and not independently annotated. Do not use for publication headline numbers -- use datasets_public.py real-world loaders instead. See PUBLICATION_PROTOCOL.md."
+}
